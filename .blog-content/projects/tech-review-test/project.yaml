@@ -1,0 +1,39 @@
+project_id: "tech-review-test"
+title: "Tech Channel 리뷰 테스트"
+created_at: "2026-01-05T17:54:00Z"
+status: "completed"
+current_phase: "completed"
+
+source:
+  type: "youtube"
+  channels:
+    - "@techChannel"
+  video_ids:
+    - "5TjM4SF7ylM"
+    - "Q2ecjC66bk0"
+    - "CjzDL7rI0O8"
+    - "pIzwKiNL3mc"
+    - "CSGZpGZtfHw"
+    - "8_fnCSGNuXU"
+    - "mRxBHzPNbAY"
+    - "QhYAoL4y7_c"
+    - "FjdA0hWHR9Y"
+    - "6zEoSH7x_8g"
+
+workflow:
+  collect:
+    completed_at: "2026-01-05T17:54:44Z"
+    videos_collected: 10
+  extract:
+    completed_at: "2026-01-05T17:55:00Z"
+    insights_count: 3
+  select:
+    completed_at: "2026-01-05T18:00:00Z"
+    selected_count: 1
+  research:
+    completed_at: "2026-01-05T18:05:00Z"
+  outline:
+    completed_at: "2026-01-05T18:10:00Z"
+    version: 1
+  write:
+    completed_at: "2026-01-05T18:20:00Z"
